@@ -8,7 +8,7 @@ on: [push, pull_request]
 
 jobs:
   ci-cd:
-    uses: HSLdevcom/transitdata-shared-workflows/.github/workflows/ci-cd-java.yml@1.0.7
+    uses: HSLdevcom/transitdata-shared-workflows/.github/workflows/ci-cd-java.yml@1.1.0
     secrets: inherit
     with:
       runTestsInsideDocker: true
